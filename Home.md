@@ -1,4 +1,4 @@
-#Welcome to the Oblivion2-XRM 
+# Welcome to the Oblivion2-XRM
 
 **Development an Testing Guide.**
 
@@ -8,8 +8,11 @@ In the mean time, If anyone is interested in playing around with the code feel f
 
 **Build Folder and Default Data Files**
 
-Here are is helpful link to the build folder with some default configuration and screen files:
-(https://dl.dropboxusercontent.com/u/92792939/build.zip)
+Here are is helpful link to the build folder which contains all defaults menu's, prompts, and configuration files, and ANSI screens.  This is updated regularly with new content so check Pull Request Notes.
+
+**Google Drive Link, no longer using Dropbox** 
+
+[Build.zip](https://drive.google.com/file/d/0ByPPRlSSb7N-MEZXRWYxdDh4R3c/view?usp=sharing)
 
 Some updates and changes have been made to versions, so you can delete the xrm-server.yaml in the root, and in the data folders all of the .yaml files, they are recreated automatically each time the system starts if they are not present.
 
