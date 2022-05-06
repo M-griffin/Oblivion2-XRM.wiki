@@ -1,6 +1,6 @@
 # Welcome to the Oblivion2-XRM
 
-**Development an Testing Guide.**
+**Development an Testing Guide.** - Slightly deprecated, This will be rewritten and updated with more useful information soon.
 
 As I get some more time, I will include a full list of development requirements needed to compile, test and work with the program.  I will also include some mock data for testing and working with the code.
 
